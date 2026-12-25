@@ -8,6 +8,8 @@
 #include <string>
 #include <string_view>
 #include <cmath>
+#include <algorithm>
+#include <array>
 
 constexpr std::size_t nbMentions = 5;
 constexpr double noteMin = 0.0;
